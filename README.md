@@ -6,7 +6,11 @@ You can access the running project [here](https://nudge-desk-seven.vercel.app/).
 
 ![CI](https://github.com/lopeznicholas118/nudge-desk/actions/workflows/ci.yml/badge.svg)
 
-**Demo video:** TBD · **Live demo:** available on request (Google sign-in is limited to approved test users)
+**Demo video:** 
+
+[![Nudge Desk – Your Personal Network Assistant \[Demo Video\]](https://markdown-videos-api.jorgenkh.no/youtube/HlmzX7Vp0og?width=480&height=270)](https://youtu.be/HlmzX7Vp0og)
+
+**Live demo:** available on request (Google sign-in is limited to approved test users)
 
 Stack: TypeScript, Next.js, Supabase (Postgres, Auth, RLS), Anthropic API (tool calling), Google Calendar OAuth, Vercel, Sentry, GitHub Actions.
 
