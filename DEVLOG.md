@@ -1,5 +1,9 @@
 # Developer Log – Nudge Desk
 
+## December 16th, 2026
+
+### **Added** the demo video
+
 ## November 23rd, 2026
 
 ### **Incorporated** a MIT License
