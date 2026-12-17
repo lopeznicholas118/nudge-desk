@@ -1,5 +1,9 @@
 # Developer Log – Nudge Desk
 
+## December 17th, 2026
+
+### **Updated** demo video thumbnail
+
 ## December 16th, 2026
 
 ### **Added** the demo video
