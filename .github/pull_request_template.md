@@ -1,10 +1,10 @@
 ## What changed
 
-Added the MIT License
+Updated the thumbnail for the demo video and made changes to the README.md file.
 
 ## Why
 
-The MIT License allows this project to be redistributed and modified by other users, given that they maintain the license text (although users have the option to place the new project under a sublicense).
+Although the thumbnail doe not show up in the README.md file due to technical reasons, I updated the thumbnail on youtube.com, and I added clarity to the judge family (by adding Claude Sonnet 5.5) in the "What I'd do next" section of the file.
 
 ## How I tested
 - [x] `gh pr checks --watch`
