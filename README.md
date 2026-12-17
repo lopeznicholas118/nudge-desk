@@ -106,5 +106,5 @@ Required variables are listed in `apps/web/.env.example`: Supabase keys, Google 
 - Past calendar events that are later cancelled aren't removed. Only the upcoming window is refreshed.
 - Production migrations are pushed by hand. A gated deploy job would automate it.
 - Grounding checks catch invented names and numbers, not invented lowercase facts. The judge is the backstop.
-- The judge and agent come from the same model family. A different judge family would be a stronger check.
+- The judge and agent come from the same model family (Claude Sonnet 5.5). A different judge family would be a stronger check.
 - Translation quality isn't evaluated, and translation isn't metered.
